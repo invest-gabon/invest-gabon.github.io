@@ -1,0 +1,4 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": { "namespace": "android_app", "package_name": "com.investgabon.app", "sha256_cert_fingerprints": ["62:ED:FE:CB:94:F6:6A:4B:5D:2C:A4:C5:DF:2F:80:90:75:86:BE:76:CE:06:6A:AC:42:EC:4F:AF:B0:F4:A6:CE"] }
+}]
